@@ -8,5 +8,8 @@ Modifiers:
 * `a` - align
 * `w` - weight
 
+Modifier  |  Meaning   |  Options                  |  Usage          | Output
+----------|------------|---------------------------|-----------------|-------------------
+`a`       | align      | `left`, `center`, `right` | `.ta-center`    | `text-align: center`
 
 **Arguments**
