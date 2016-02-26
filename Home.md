@@ -1,4 +1,6 @@
-# SCSS-Util
+# SCSS Utility Framework
+
+**What More Do you Need?**
 
 ## Grid
 
