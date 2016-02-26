@@ -6,6 +6,7 @@
 
 `.container`<br>
 `.row`<br>
+
 `.col-6`<br>
 `.col-sm-4`<br>
 `.col-lg-2`<br>
